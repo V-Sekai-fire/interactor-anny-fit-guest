@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "interactor-anny-fit-guest"
+abstract: "The ANNY-SOMA-X body fit as a godot-sandbox guest: the phenotype and local-change sliders fitted to a character's segment lengths with the in-guest L-BFGS-B, on the CPU and on RenderingDevice."
+type: software
+authors:
+  - family-names: "Lee"
+    given-names: "K. S. Ernest (iFire)"
+license:
+  - Apache-2.0
+  - MIT
+repository-code: "https://github.com/V-Sekai-fire/interactor-anny-fit-guest"
