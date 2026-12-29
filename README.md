@@ -8,11 +8,17 @@ The ANNY-SOMA-X body fit as a godot-sandbox guest: the phenotype and local-chang
 
 ## Build and run
 
-There is no guest source to build yet.
+The guest builds with the RISC-V sysroot's toolchain file and `contract-runtime-guest` checked out as `2-contract/guest-runtime`
+under a workspace root:
+
+```sh
+cmake -S guest -B build/rv64 -G Ninja -DCMAKE_TOOLCHAIN_FILE=<riscv64-sysroot>/toolchain.cmake -DWEFT_ROOT=<workspace root>
+cmake --build build/rv64 --target anny_fit
+```
 
 ## Status
 
-Skeleton only: no guest source yet. The plan is in `sinew-mocap/solve` `core/lbfgsb/tests/anny_fit` and the session notes.
+The body fit is written (`guest/anny_fit/main.cpp`). No workflow builds the ELF. The plan is in `sinew-mocap/solve` `core/lbfgsb/tests/anny_fit` and the session notes.
 
 ## Licence
 
